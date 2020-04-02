@@ -7,3 +7,6 @@ git status
 git commit -a -m"first-project"
 git remote add origin https://github.com/SergeyBogomolov/DecorTime.git
 git push -u origin master
+
+далее push
+чтобы выгрузить файлы файлы из репозитория git pull
