@@ -10,3 +10,7 @@ git push -u origin master
 
 далее push
 чтобы выгрузить файлы файлы из репозитория git pull
+
+Игнорирование файлов:
+.gitignore
+ Мониторинг удобства коммитов https://www.gitkraken.com/
