@@ -1,5 +1,16 @@
 скачиваем SFTP
 Далее нажимаем ctrl+shift+P
 Настраиваем данные хоста, пользователя, пароль, порт, путь
+{
+    "name": "My Server",
+    "host": "",
+    "protocol": "sftp", 
+    "port": 9999,
+    "username": "",
+    "password": "",
+    "remotePath": "/home/u742943/mydomen/www/",
+    "uploadOnSave": true
+}
+
 
 Чтобы редактировать: editor local
