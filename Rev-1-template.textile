@@ -1,8 +1,19 @@
 Поддержка HTML
 файл catalog\view\theme\revolution\template\product\product.tpl
 
-<?php echo $block['description']; ?>
+<pre><code><?php echo $block['description']; ?></code></pre>
 
 заменить на
 
-<?php echo html_entity_decode($block['description']); ?>
+<pre><code><?php echo html_entity_decode($block['description']); ?></code></pre>
+
+***
+catalog/view/theme/revolution/template/revolution/revsocvinsta.tpl
+<pre><code><?php if (isset($userInfo['user']['media']['nodes']) && is_array($userInfo['user']['media']['nodes']) && count($userInfo['user']['media']['nodes'])>0) { ?>
+<?php foreach ($userInfo['user']['media']['nodes'] as $image) { ?>
+            <?php $i++; if ($i==10) break; ?>
+            <a href="https://www.instagram.com/p/<?= $image['code'] ?>/" target="_blank">
+                <img src="<?= $image['thumbnail_src'] ?>" class="img-responsive" alt="" />
+            </a>
+            <?php } ?>
+<?php } ?></code></pre>
