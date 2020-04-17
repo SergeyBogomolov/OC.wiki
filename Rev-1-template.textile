@@ -1,3 +1,4 @@
+Поддержка HTML
 файл catalog\view\theme\revolution\template\product\product.tpl
 
 <?php echo $block['description']; ?>
