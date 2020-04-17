@@ -1,0 +1,7 @@
+файл catalog\view\theme\revolution\template\product\product.tpl
+
+<?php echo $block['description']; ?>
+
+заменить на
+
+<?php echo html_entity_decode($block['description']); ?>
