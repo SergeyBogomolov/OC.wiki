@@ -1,0 +1,6 @@
+Ошибка в your-site.ru/catalog
+
+Поменять в htaccess
+
+<pre><code>RewriteCond %{REQUEST_FILENAME} !-f [OR]
+RewriteCond %{REQUEST_FILENAME} !-d</code></pre>
